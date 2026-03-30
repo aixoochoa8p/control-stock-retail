@@ -35,3 +35,19 @@ Este proyecto está inspirado en mi experiencia real en Farmacity, donde trabaj�
 
 3. Se generará automáticamente:
   - reporte_stock.txt
+
+
+## Ejemplo de salida
+
+=== ALERTAS DE STOCK ===
+
+Productos con stock bajo:
+- Ibuprofeno 400mg | Stock: 5
+- Alcohol en gel 250ml | Stock: 8
+- Protector Solar FPS50 | Stock: 3
+- Jarabe para la tos | Stock: 2
+
+Productos sin rotación:
+- Shampoo Anticaspa | Ventas: 0
+- Jarabe para la tos | Ventas: 0
+

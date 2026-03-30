@@ -1,2 +1,37 @@
-# control-stock-retail
-Sistema en Python para analizar inventarios y generar alertas de stock bajo o sin rotación. Proyecto inspirado en mi experiencia en Farmacity, aplicando automatización para mejorar control y reposición en retail.
+# Sistema de Control de Stock y Alertas para Retail
+
+Proyecto desarrollado en Python para analizar inventarios y generar alertas automáticas sobre productos con bajo stock o sin rotación.  
+Este proyecto está inspirado en mi experiencia real en Farmacity, donde trabajé con control de stock, reposición y organización operativa.
+
+---
+
+## Funcionalidades
+
+- Detecta productos con stock crítico  
+- Identifica artículos sin rotación  
+- Genera un reporte automático en TXT  
+- Procesa inventarios desde archivos CSV  
+- Ideal para tiendas físicas, farmacias y e‑commerce  
+
+---
+
+## Archivos incluidos
+
+- `control_stock.py` → Script principal  
+- `stock.csv` → Inventario de ejemplo  
+- `reporte_stock.txt` → Archivo generado automáticamente  
+
+---
+
+## Cómo usarlo
+
+1. Colocar un archivo `stock.csv` con las columnas:
+   - `producto`
+   - `stock`
+   - `ventas`
+
+2. Ejecutar:
+   python contorl_stock.py
+
+3. Se generará automáticamente:
+  - reporte_stock.txt

@@ -31,7 +31,7 @@ Este proyecto está inspirado en mi experiencia real en Farmacity, donde trabaj�
    - `ventas`
 
 2. Ejecutar:
-   python contorl_stock.py
+   python control_stock.py
 
 3. Se generará automáticamente:
   - reporte_stock.txt

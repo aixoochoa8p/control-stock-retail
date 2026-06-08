@@ -51,3 +51,14 @@ Productos sin rotación:
 - Shampoo Anticaspa | Ventas: 0
 - Jarabe para la tos | Ventas: 0
 
+
+## Tecnologías utilizadas
+- Python 3
+- Pandas
+- CSV
+
+## Autor
+Aixo Ochoa  
+Estudiante de Medicina (UBA) & Análisis de Datos | Talento Tech  
+[github.com/aixochoa](https://github.com/aixochoa)
+
